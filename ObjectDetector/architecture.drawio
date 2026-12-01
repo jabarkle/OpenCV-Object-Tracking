@@ -1,0 +1,603 @@
+<mxfile host="diagram-skills">
+  <diagram id="overview" name="Overview">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1413" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="overview-0" />
+        <mxCell id="overview-1" parent="overview-0" />
+        <object id="user" kind="external" label="User" desc="Opens media, clicks objects, plays and seeks video" tooltip="Opens media, clicks objects, plays and seeks video">
+          <mxCell vertex="1" parent="overview-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="86" y="85" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch" kind="system" label="App Launch" files="app.py, run.sh, ClickToTrack.desktop" desc="Desktop entry and launcher that start the Qt app and open the main window" tooltip="Desktop entry and launcher that start the Qt app and open the main window&#10;app.py, run.sh, ClickToTrack.desktop" link="data:page/id,launch-detail" orig_style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="overview-1" style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="590" y="52" width="240" height="106" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch:app.py" label="app.py" kind="row" files="app.py" tooltip="app.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="34" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch:run.sh" label="run.sh" kind="row" files="run.sh" tooltip="run.sh" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="58" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch:ClickToTrack.desktop" label="ClickToTrack.desktop" kind="row" files="ClickToTrack.desktop" tooltip="ClickToTrack.desktop" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="82" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui" kind="system" label="User Interface" files="ui/main_window.py, ui/video_view.py, ui/style.qss" desc="Main window, toolbar and video canvas; wires clicks, playback and tracking together" tooltip="Main window, toolbar and video canvas; wires clicks, playback and tracking together&#10;ui/main_window.py, ui/video_view.py, ui/style.qss" link="data:page/id,ui-detail" orig_style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="overview-1" style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="1134" y="258" width="240" height="106" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui:ui/main_window.py" label="ui/main_window.py" kind="row" files="ui/main_window.py" tooltip="ui/main_window.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="34" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui:ui/video_view.py" label="ui/video_view.py" kind="row" files="ui/video_view.py" tooltip="ui/video_view.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="58" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui:ui/style.qss" label="ui/style.qss" kind="row" files="ui/style.qss" tooltip="ui/style.qss" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="82" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="seg" kind="system" label="Click Segmentation" files="core/segmenter.py" desc="Turns a click point into a bounding box with GrabCut / flood-fill" tooltip="Turns a click point into a bounding box with GrabCut / flood-fill&#10;core/segmenter.py" link="data:page/id,seg-detail" orig_style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="overview-1" style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="590" y="376" width="240" height="58" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="seg:core/segmenter.py" label="core/segmenter.py" kind="row" files="core/segmenter.py" tooltip="core/segmenter.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="seg" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="34" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk" kind="system" label="Object Tracking" files="core/tracker.py, tests/test_tracker.py" desc="Follows clicked objects frame to frame with OpenCV correlation trackers" tooltip="Follows clicked objects frame to frame with OpenCV correlation trackers&#10;core/tracker.py, tests/test_tracker.py" link="data:page/id,trk-detail" orig_style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="overview-1" style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="590" y="470" width="240" height="82" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk:core/tracker.py" label="core/tracker.py" kind="row" files="core/tracker.py" tooltip="core/tracker.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="trk" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="34" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk:tests/test_tracker.py" label="tests/test_tracker.py" kind="row" files="tests/test_tracker.py" tooltip="tests/test_tracker.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="trk" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="58" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="vid" kind="system" label="Video Input" files="core/video_source.py" desc="Reads video files on a background thread with play / pause / seek" tooltip="Reads video files on a background thread with play / pause / seek&#10;core/video_source.py" link="data:page/id,vid-detail" orig_style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="overview-1" style="swimlane;html=1;whiteSpace=wrap;childLayout=stackLayout;horizontal=1;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;startSize=34;rounded=1;arcSize=4;fontStyle=1;strokeWidth=2;swimlaneFillColor=#FFFFFF;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="590" y="282" width="240" height="58" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="vid:core/video_source.py" label="core/video_source.py" kind="row" files="core/video_source.py" tooltip="core/video_source.py" orig_style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#FFFFFF;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="vid" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontFamily=monospace;strokeColor=none;fillColor=#DCFCE7;fontColor=#14532D;">
+            <mxGeometry x="0" y="34" width="240" height="24" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="media" kind="store" label="Image / video files" desc="Media the user opens, e.g. test videos/" tooltip="Media the user opens, e.g. test videos/">
+          <mxCell vertex="1" parent="overview-1" style="shape=cylinder3;boundedLbl=1;size=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="86" y="206" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="opencv" kind="external" label="OpenCV (contrib, headless)" desc="Segmentation, tracker and video-decoding library" tooltip="Segmentation, tracker and video-decoding library">
+          <mxCell vertex="1" parent="overview-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="52" y="318" width="214" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="qt" kind="external" label="PySide6 (Qt)" desc="GUI toolkit, signals and threads" tooltip="GUI toolkit, signals and threads">
+          <mxCell vertex="1" parent="overview-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="650" y="588" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="overview-e1" edge="1" parent="overview-1" source="user" target="launch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.333;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="launch (optional file path)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e2" edge="1" parent="overview-1" source="launch" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.125;entryDx=0;entryDy=0;" value="starts window, file path">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1104" y="105" />
+              <mxPoint x="1104" y="271" />
+            </Array>
+            <mxPoint x="-83" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e3" edge="1" parent="overview-1" source="user" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.667;exitDx=0;exitDy=0;entryX=0.000;entryY=0.250;entryDx=0;entryDy=0;" value="clicks, open, play, seek">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286" y="125" />
+              <mxPoint x="286" y="213" />
+              <mxPoint x="1094" y="213" />
+              <mxPoint x="1094" y="284" />
+            </Array>
+            <mxPoint x="18" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e4" edge="1" parent="overview-1" source="media" target="vid" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.667;exitDx=0;exitDy=0;entryX=0.000;entryY=0.333;entryDx=0;entryDy=0;" value="video files">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286" y="246" />
+              <mxPoint x="286" y="301" />
+            </Array>
+            <mxPoint x="28" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e5" edge="1" parent="overview-1" source="media" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.333;exitDx=0;exitDy=0;entryX=0.000;entryY=0.375;entryDx=0;entryDy=0;" value="images">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1084" y="226" />
+              <mxPoint x="1084" y="298" />
+            </Array>
+            <mxPoint x="-26" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e6" edge="1" parent="overview-1" source="vid" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="frames">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e7" edge="1" parent="overview-1" source="seg" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.625;entryDx=0;entryDy=0;" value="bounding box">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1084" y="405" />
+              <mxPoint x="1084" y="324" />
+            </Array>
+            <mxPoint x="-40" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e8" edge="1" parent="overview-1" source="trk" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.750;entryDx=0;entryDy=0;" value="tracked boxes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1094" y="511" />
+              <mxPoint x="1094" y="338" />
+            </Array>
+            <mxPoint x="-87" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e9" edge="1" parent="overview-1" source="opencv" target="seg" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="GrabCut, flood fill">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="296" y="348" />
+              <mxPoint x="296" y="405" />
+            </Array>
+            <mxPoint x="28" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e10" edge="1" parent="overview-1" source="opencv" target="trk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.750;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="CSRT / KCF trackers">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="286" y="363" />
+              <mxPoint x="286" y="511" />
+            </Array>
+            <mxPoint x="74" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e11" edge="1" parent="overview-1" source="opencv" target="vid" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.250;exitDx=0;exitDy=0;entryX=0.000;entryY=0.667;entryDx=0;entryDy=0;" value="decoded frames">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="333" />
+              <mxPoint x="540" y="321" />
+            </Array>
+            <mxPoint x="-6" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overview-e12" edge="1" parent="overview-1" source="qt" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.875;entryDx=0;entryDy=0;" value="widgets, events">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1104" y="618" />
+              <mxPoint x="1104" y="351" />
+            </Array>
+            <mxPoint x="-122" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="launch-detail" name="App Launch">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1915" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="launch-detail-0" />
+        <mxCell id="launch-detail-1" parent="launch-detail-0" />
+        <object id="launch.desktop" kind="component" label="Desktop entry&lt;br&gt;ClickToTrack.desktop" files="ClickToTrack.desktop" desc="App-menu / desktop shortcut that runs run.sh" tooltip="App-menu / desktop shortcut that runs run.sh&#10;ClickToTrack.desktop" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="458" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch.run" kind="component" label="Launcher script&lt;br&gt;run.sh" files="run.sh" desc="Clears PYTHONPATH and runs app.py with the project venv's Python" tooltip="Clears PYTHONPATH and runs app.py with the project venv's Python&#10;run.sh" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="812" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch.app" kind="component" label="App entry point&lt;br&gt;app.py" files="app.py" desc="Creates the QApplication, loads the stylesheet and icon, shows MainWindow and opens an optional file argument" imports="ui/main_window.py" tooltip="Creates the QApplication, loads the stylesheet and icon, shows MainWindow and opens an optional file argument&#10;app.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="1257" y="62" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch.ref.ui-main" kind="external" label="Main window&lt;br&gt;ui/main_window.py" files="ui/main_window.py" imports="core/segmenter.py, core/tracker.py, core/video_source.py, ui/video_view.py" tooltip="ui/main_window.py" link="data:page/id,ui-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="1696" y="62" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch.ref.ui-style" kind="external" label="Dark theme&lt;br&gt;ui/style.qss" files="ui/style.qss" tooltip="ui/style.qss" link="data:page/id,ui-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="launch-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="812" y="150" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="launch.user" kind="external" label="User" desc="Double-clicks the app or runs it from a terminal" tooltip="Double-clicks the app or runs it from a terminal">
+          <mxCell vertex="1" parent="launch-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="52" y="53" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="launch-detail-e1" edge="1" parent="launch-detail-1" source="launch.user" target="launch.desktop" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="double-click">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object id="launch-detail-e2" label="exec" basis="judgment">
+          <mxCell edge="1" parent="launch-detail-1" source="launch.desktop" target="launch.run" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="launch-detail-e3" label="venv python + args" basis="judgment">
+          <mxCell edge="1" parent="launch-detail-1" source="launch.run" target="launch.app" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.333;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="launch-detail-e4" label="stylesheet text" basis="judgment">
+          <mxCell edge="1" parent="launch-detail-1" source="launch.ref.ui-style" target="launch.app" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.667;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1207" y="181" />
+                <mxPoint x="1207" y="104" />
+              </Array>
+              <mxPoint x="-39" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="launch-detail-e5" label="file path to open" basis="judgment">
+          <mxCell edge="1" parent="launch-detail-1" source="launch.app" target="launch.ref.ui-main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ui-detail" name="User Interface">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1181" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="ui-detail-0" />
+        <mxCell id="ui-detail-1" parent="ui-detail-0" />
+        <object id="ui.main" kind="component" label="Main window&lt;br&gt;ui/main_window.py" files="ui/main_window.py" desc="Toolbar, file loading, playback controls; on click segments a box and adds a tracker, on each frame updates trackers" imports="core/segmenter.py, core/tracker.py, core/video_source.py, ui/video_view.py" tooltip="Toolbar, file loading, playback controls; on click segments a box and adds a tracker, on each frame updates trackers&#10;ui/main_window.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="962" y="270" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.view" kind="component" label="Video canvas&lt;br&gt;ui/video_view.py" files="ui/video_view.py" desc="Aspect-fit frame display that maps mouse clicks to image pixels and draws tracked boxes" imports="core/tracker.py" tooltip="Aspect-fit frame display that maps mouse clicks to image pixels and draws tracked boxes&#10;ui/video_view.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="497" y="206" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.style" kind="component" label="Dark theme&lt;br&gt;ui/style.qss" files="ui/style.qss" desc="Qt stylesheet loaded at startup" tooltip="Qt stylesheet loaded at startup&#10;ui/style.qss" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="52" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.ref.app" kind="external" label="App entry point&lt;br&gt;app.py" files="app.py" imports="ui/main_window.py" tooltip="app.py" link="data:page/id,launch-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="497" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.ref.seg" kind="external" label="Click segmenter&lt;br&gt;core/segmenter.py" files="core/segmenter.py" tooltip="core/segmenter.py" link="data:page/id,seg-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="497" y="360" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.ref.trk" kind="external" label="Multi-object tracker&lt;br&gt;core/tracker.py" files="core/tracker.py" tooltip="core/tracker.py" link="data:page/id,trk-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="52" y="166" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.ref.vid" kind="external" label="Video reader&lt;br&gt;core/video_source.py" files="core/video_source.py" tooltip="core/video_source.py" link="data:page/id,vid-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="497" y="458" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.user" kind="external" label="User" desc="Clicks objects, opens files, plays and seeks" tooltip="Clicks objects, opens files, plays and seeks">
+          <mxCell vertex="1" parent="ui-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="52" y="264" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui.media" kind="store" label="Image files" desc="Images read directly with cv2.imread" tooltip="Images read directly with cv2.imread">
+          <mxCell vertex="1" parent="ui-detail-1" style="shape=cylinder3;boundedLbl=1;size=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="497" y="556" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ui-detail-e1" label="file path to open" basis="judgment">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.ref.app" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.111;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="942" y="83" />
+                <mxPoint x="942" y="276" />
+              </Array>
+              <mxPoint x="-97" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e2" label="stylesheet text" basis="judgment">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.style" target="ui.ref.app" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <mxCell id="ui-detail-e3" edge="1" parent="ui-detail-1" source="ui.user" target="ui.view" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.333;exitDx=0;exitDy=0;entryX=0.000;entryY=0.667;entryDx=0;entryDy=0;" value="mouse clicks">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="252" y="284" />
+              <mxPoint x="252" y="247" />
+            </Array>
+            <mxPoint x="18" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ui-detail-e4" edge="1" parent="ui-detail-1" source="ui.user" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.667;exitDx=0;exitDy=0;entryX=0.000;entryY=0.556;entryDx=0;entryDy=0;" value="open / play / seek / clear">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-10" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object id="ui-detail-e5" label="click in image coords" basis="import">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.view" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.333;exitDx=0;exitDy=0;entryX=0.000;entryY=0.333;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="922" y="227" />
+                <mxPoint x="922" y="290" />
+              </Array>
+              <mxPoint x="-32" y="-11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e6" label="frames, tracked boxes" basis="judgment">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.main" target="ui.view" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.000;exitY=0.444;exitDx=0;exitDy=0;entryX=1.000;entryY=0.667;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="912" y="297" />
+                <mxPoint x="912" y="247" />
+              </Array>
+              <mxPoint x="-25" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e7" label="bounding box" basis="import">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.ref.seg" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.667;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="912" y="391" />
+                <mxPoint x="912" y="311" />
+              </Array>
+              <mxPoint x="-40" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e8" label="tracked boxes, algorithms" basis="import">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.ref.trk" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.333;exitDx=0;exitDy=0;entryX=0.000;entryY=0.222;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="252" y="187" />
+                <mxPoint x="252" y="150" />
+                <mxPoint x="932" y="150" />
+                <mxPoint x="932" y="283" />
+              </Array>
+              <mxPoint x="-58" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e9" label="TrackedObject type" basis="import">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.ref.trk" target="ui.view" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.667;exitDx=0;exitDy=0;entryX=0.000;entryY=0.333;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="447" y="207" />
+                <mxPoint x="447" y="227" />
+              </Array>
+              <mxPoint x="-10" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e10" label="frames (frame_ready)" basis="import">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.ref.vid" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.778;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="922" y="489" />
+                <mxPoint x="922" y="318" />
+              </Array>
+              <mxPoint x="-86" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ui-detail-e11" label="images" basis="judgment">
+          <mxCell edge="1" parent="ui-detail-1" source="ui.media" target="ui.main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;dashed=1;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.889;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="932" y="586" />
+                <mxPoint x="932" y="325" />
+              </Array>
+              <mxPoint x="-112" y="29" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="seg-detail" name="Click Segmentation">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1123" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="seg-detail-0" />
+        <mxCell id="seg-detail-1" parent="seg-detail-0" />
+        <object id="seg.click" kind="component" label="Click segmenter&lt;br&gt;core/segmenter.py" files="core/segmenter.py" desc="Crops around the click, tries GrabCut then flood-fill, falls back to a fixed box" tooltip="Crops around the click, tries GrabCut then flood-fill, falls back to a fixed box&#10;core/segmenter.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="seg-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="497" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="seg.ref.ui-main" kind="external" label="Main window&lt;br&gt;ui/main_window.py" files="ui/main_window.py" imports="core/segmenter.py, core/tracker.py, core/video_source.py, ui/video_view.py" tooltip="ui/main_window.py" link="data:page/id,ui-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="seg-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="903" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="seg.opencv" kind="external" label="OpenCV" desc="GrabCut, flood fill, connected components" tooltip="GrabCut, flood fill, connected components">
+          <mxCell vertex="1" parent="seg-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="52" y="53" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="seg-detail-e1" edge="1" parent="seg-detail-1" source="seg.opencv" target="seg.click" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="segmentation masks">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object id="seg-detail-e2" label="bounding box" basis="import">
+          <mxCell edge="1" parent="seg-detail-1" source="seg.click" target="seg.ref.ui-main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="trk-detail" name="Object Tracking">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1253" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="trk-detail-0" />
+        <mxCell id="trk-detail-1" parent="trk-detail-0" />
+        <object id="trk-detail.group.core" label="core/" kind="group">
+          <mxCell vertex="1" parent="trk-detail-1" style="swimlane;html=1;whiteSpace=wrap;startSize=26;collapsible=1;dashed=1;align=left;spacingLeft=8;fontStyle=0;fontSize=11;fillColor=none;swimlaneFillColor=none;strokeColor=#CBD5E1;fontColor=#64748B;">
+            <mxGeometry x="482" y="68" width="228" height="132" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk-detail.group.tests" label="tests/" kind="group">
+          <mxCell vertex="1" parent="trk-detail-1" style="swimlane;html=1;whiteSpace=wrap;startSize=26;collapsible=1;dashed=1;align=left;spacingLeft=8;fontStyle=0;fontSize=11;fillColor=none;swimlaneFillColor=none;strokeColor=#CBD5E1;fontColor=#64748B;">
+            <mxGeometry x="986" y="52" width="228" height="132" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk.multi" kind="component" label="Multi-object tracker&lt;br&gt;core/tracker.py" files="core/tracker.py" desc="Wraps CSRT/KCF trackers per object, probes which work, and drops tracks that are lost, drift or leave the frame" tooltip="Wraps CSRT/KCF trackers per object, probes which work, and drops tracks that are lost, drift or leave the frame&#10;core/tracker.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="trk-detail.group.core" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="24" y="46" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk.tests" kind="component" label="Tracker cleanup tests&lt;br&gt;tests/test_tracker.py" files="tests/test_tracker.py" desc="Unit tests for removing failed, off-frame, edge-pinned and drifted tracks" imports="core/tracker.py" tooltip="Unit tests for removing failed, off-frame, edge-pinned and drifted tracks&#10;tests/test_tracker.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="trk-detail.group.tests" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="24" y="46" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk.ref.ui-main" kind="external" label="Main window&lt;br&gt;ui/main_window.py" files="ui/main_window.py" imports="core/segmenter.py, core/tracker.py, core/video_source.py, ui/video_view.py" tooltip="ui/main_window.py" link="data:page/id,ui-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="trk-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="986" y="220" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk.ref.ui-view" kind="external" label="Video canvas&lt;br&gt;ui/video_view.py" files="ui/video_view.py" imports="core/tracker.py" tooltip="ui/video_view.py" link="data:page/id,ui-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="trk-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="986" y="318" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="trk.opencv" kind="external" label="OpenCV" desc="CSRT / KCF trackers, histograms" tooltip="CSRT / KCF trackers, histograms">
+          <mxCell vertex="1" parent="trk-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="52" y="114" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="trk-detail-e1" edge="1" parent="trk-detail-1" source="trk.opencv" target="trk.multi" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="tracker results">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-14" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object id="trk-detail-e2" label="tracker under test" basis="import">
+          <mxCell edge="1" parent="trk-detail-1" source="trk.multi" target="trk.tests" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.250;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="trk-detail-e3" label="tracked boxes" basis="import">
+          <mxCell edge="1" parent="trk-detail-1" source="trk.multi" target="trk.ref.ui-main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="746" y="144" />
+                <mxPoint x="746" y="251" />
+              </Array>
+              <mxPoint x="65" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="trk-detail-e4" label="TrackedObject type" basis="import">
+          <mxCell edge="1" parent="trk-detail-1" source="trk.multi" target="trk.ref.ui-view" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.750;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="736" y="160" />
+                <mxPoint x="736" y="349" />
+              </Array>
+              <mxPoint x="106" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="vid-detail" name="Video Input">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1587" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="vid-detail-0" />
+        <mxCell id="vid-detail-1" parent="vid-detail-0" />
+        <object id="vid.source" kind="component" label="Video reader&lt;br&gt;core/video_source.py" files="core/video_source.py" desc="QThread that decodes a video at source FPS and emits frames; supports play, pause, seek" tooltip="QThread that decodes a video at source FPS and emits frames; supports play, pause, seek&#10;core/video_source.py" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="vid-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="864" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="vid.ref.ui-main" kind="external" label="Main window&lt;br&gt;ui/main_window.py" files="ui/main_window.py" imports="core/segmenter.py, core/tracker.py, core/video_source.py, ui/video_view.py" tooltip="ui/main_window.py" link="data:page/id,ui-detail" orig_style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;" status="passed">
+          <mxCell vertex="1" parent="vid-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fontStyle=1;strokeWidth=2;fillColor=#DCFCE7;strokeColor=#16A34A;fontColor=#14532D;">
+            <mxGeometry x="1368" y="52" width="180" height="62" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="vid.media" kind="store" label="Video files" desc="e.g. test videos/crossroads_traffic_aerial.mp4" tooltip="e.g. test videos/crossroads_traffic_aerial.mp4">
+          <mxCell vertex="1" parent="vid-detail-1" style="shape=cylinder3;boundedLbl=1;size=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="52" y="53" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="vid.opencv" kind="external" label="OpenCV VideoCapture" desc="Video decoding" tooltip="Video decoding">
+          <mxCell vertex="1" parent="vid-detail-1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;dashed=1;fillColor=#FFFFFF;strokeColor=#94A3B8;fontColor=#1E293B;">
+            <mxGeometry x="445" y="53" width="180" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="vid-detail-e1" edge="1" parent="vid-detail-1" source="vid.media" target="vid.opencv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="video file">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vid-detail-e2" edge="1" parent="vid-detail-1" source="vid.opencv" target="vid.source" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;" value="decoded frames">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object id="vid-detail-e3" label="frames (frame_ready signal)" basis="import">
+          <mxCell edge="1" parent="vid-detail-1" source="vid.source" target="vid.ref.ui-main" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;endFill=1;strokeColor=#94A3B8;strokeWidth=1.5;fontColor=#475569;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1.000;exitY=0.500;exitDx=0;exitDy=0;entryX=0.000;entryY=0.500;entryDx=0;entryDy=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="11" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

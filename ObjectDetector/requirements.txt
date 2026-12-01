@@ -1,0 +1,5 @@
+PySide6>=6.6
+# headless build: the GUI is PySide6; regular opencv bundles its own Qt,
+# which conflicts with PySide6's platform plugins
+opencv-contrib-python-headless>=4.9
+numpy>=1.26

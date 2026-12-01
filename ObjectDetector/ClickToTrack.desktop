@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Click-to-Track
+Comment=Click an object in an image or video to detect and track it
+Exec=/home/jesse/Desktop/ObjectDetector/run.sh
+Icon=/home/jesse/Desktop/ObjectDetector/ui/icon.png
+Terminal=false
+Categories=Graphics;Video;
+StartupNotify=true
